@@ -3,7 +3,7 @@
 Nyílt világú 3D western játék macOS-re, Godot 4.7-tel készítve. A játék nyelve magyar.
 
 ![Dustwood főutcája](jatek.png)
-![A bánya](banya.png)
+![Omaha főutcája a kapitóliummal](omaha.png)
 
 ## Letöltés és indítás
 
