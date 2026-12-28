@@ -21,6 +21,7 @@ A csomag Apple Silicon és Intel processzorra is készült, de csak Apple Silico
 | Shift | futás |
 | Space | ugrás |
 | Bal / jobb egérgomb | lövés / célzás |
+| Q | célzás (rövid nyomás: fent marad, nyomva tartva: amíg fogod) |
 | E | beszélgetés, használat |
 | F | ló |
 | B | bolt |
