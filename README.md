@@ -40,7 +40,7 @@ A second state on the east coast, with a map of its own.
 
 ## Download and start
 
-1. Open the [Releases](../../releases/latest) page and download `WesternMystery-macOS.zip` (about 425 MB).
+1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.3-macOS.zip` (about 425 MB).
 2. Unpack it and start the **Western Mystery** app.
 3. macOS will block the first start, because the game is not notarized by Apple. If you trust the source: **System Settings → Privacy & Security → Open Anyway**.
 
@@ -94,4 +94,4 @@ Nyílt világú 3D western játék macOS-re. Az 1.3 óta angolul indul; magyarra
 
 **Újdonságok az 1.3-ban:** angol nyelv; kevésbé melegíti a gépet (nagyjából harmadával kevesebb processzormunka, választható képkocka-korlát); kb. kétszer akkora New Land három új északi várossal, hóval, jéggel, fjorddal és 20 méteres sziklaparttal; új, saját Blender-modellek (vonat, .38-as revolver, kút); a letöltött modellek szerzői a játékban és fent is fel vannak tüntetve.
 
-**Indítás:** töltsd le a `WesternMystery-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
+**Indítás:** töltsd le a `WesternMystery-1.3-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
