@@ -7,6 +7,15 @@ An open-world 3D western for macOS, made with Godot 4.7. In English and Hungaria
 ![The main street of Dustwood](jatek.png)
 ![The main street of Omaha with the Capitol](omaha.png)
 
+## New in 1.3.2
+
+- **All movement of the people was redone**: feet stay where they are put down, the body leans into turns, and poses flow into each other instead of snapping.
+- **New moves**: swinging into the saddle and down again, climbing ladders hand over hand, swimming, bending down to search a body, drinking, reloading round by round.
+- **Falling**: people jerk when hit and fall on their back or face, riders drop from the saddle, horses go down on their knees and roll over.
+- Townsfolk tip their hats, check their watches, wipe their brows; cattle and deer walk with a four-beat gait.
+
+![Mounting, a bandit shot from the saddle, a running child](mozgas.png)
+
 ## New in 1.3.1
 
 - **The people were remodelled in Blender**: faces with wrinkles, lips, eyelids and ears, strand hair and beards, hands with finer fingers, boots, belts, holsters, coats with tails, shawls, aprons, braces, glasses, pipes, ties and new hats.
@@ -48,7 +57,7 @@ A second state on the east coast, with a map of its own.
 
 ## Download and start
 
-1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.3.1-macOS.zip` (about 420 MB).
+1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.3.2-macOS.zip` (about 420 MB).
 2. Unpack it and start the **Western Mystery** app.
 3. macOS will block the first start, because the game is not notarized by Apple. If you trust the source: **System Settings → Privacy & Security → Open Anyway**.
 
@@ -99,8 +108,10 @@ All other models, the sounds, the music and the films were made for this game.
 
 Nyílt világú 3D western játék macOS-re. Az 1.3 óta angolul indul; magyarra a **Settings → Language / Nyelv** pontban lehet átállítani, a címképernyőről vagy a szünet menüből, játék közben is.
 
+**Újdonságok az 1.3.2-ben:** az emberek minden mozgása megújult: járás, futás, fel- és leszállás a lóról, létramászás, úszás, találat és esés, ivás, átkutatás; a pózok átúsznak egymásba.
+
 **Újdonságok az 1.3.1-ben:** az emberek Blenderben újramodellezve: részletesebb arcok, haj, szakáll, kezek, ruhák, kalapok; szakmánként négyféle ember, 16 különböző bandita.
 
 **Újdonságok az 1.3-ban:** angol nyelv; kevésbé melegíti a gépet (nagyjából harmadával kevesebb processzormunka, választható képkocka-korlát); kb. kétszer akkora New Land három új északi várossal, hóval, jéggel, fjorddal és 20 méteres sziklaparttal; új, saját Blender-modellek (vonat, .38-as revolver, kút); a letöltött modellek szerzői a játékban és fent is fel vannak tüntetve.
 
-**Indítás:** töltsd le a `WesternMystery-1.3.1-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
+**Indítás:** töltsd le a `WesternMystery-1.3.2-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
