@@ -7,6 +7,24 @@ An open-world 3D western for macOS, made with Godot 4.7. In English and Hungaria
 ![The main street of Dustwood](jatek.png)
 ![The main street of Omaha with the Capitol](omaha.png)
 
+## New in 1.5
+
+Things to do all over the world, not only in the story.
+
+- **Combat**: hawk eye (`C`) slows the world while aiming, headshots do triple damage, crouching (`Ctrl`) hides you behind cover, and marks show your hits and where shots come from.
+- **Duels**: ten ever faster gunmen in the towns. **Fist fights** by the saloons from the afternoon on.
+- **On the road**: ambushes, robbed travellers and stuck wagons; now and then a gang rides into town.
+- **Robbery**: shop counters and the safe on the train – and the law comes after you.
+- **Treasure maps, fishing, camping** (`T`) and a **whistle** for your horse (`X`).
+- **Six outfits** for your cowboy, and a **fame** page with stars and titles.
+- **Controller support** (not yet tested with a real controller).
+- **Horses walk on the docks**, piers and ramps instead of falling through, and **their hooves can be heard properly**, on earth and on boards; other horses nearby too.
+- Fixed: `Esc` did not open the pause menu during play; county names stayed Hungarian in the English version.
+
+![A duel on the main street of Dustwood](parbaj.png)
+![A fist fight by the saloon, in the gambler's outfit](okolharc.png)
+![Riding along the pier at Port Sterling](molo.png)
+
 ## New in 1.4.1
 
 - **The player's cowboy moves like a real person too**: standing, walking, running and sitting come from motion capture, fitted to his own proportions.
@@ -81,11 +99,11 @@ A second state on the east coast, with a map of its own.
 
 ## Download and start
 
-1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.4.1-macOS.zip` (about 461 MB).
+1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.5-macOS.zip` (about 461 MB).
 2. Unpack it and start the **Western Mystery** app.
 3. macOS will block the first start, because the game is not notarized by Apple. If you trust the source: **System Settings → Privacy & Security → Open Anyway**.
 
-Built for Apple Silicon and Intel, but only tested on Apple Silicon (M4). About 780 MB unpacked.
+Built for Apple Silicon and Intel, but only tested on Apple Silicon (M4). About 776 MB unpacked.
 
 ## Controls
 
@@ -96,8 +114,12 @@ Built for Apple Silicon and Intel, but only tested on Apple Silicon (M4). About 
 | Space | jump |
 | Left / right mouse button | shoot / aim |
 | Q | aim (tap: stays on, hold: as long as you hold it) |
+| C | hawk eye while aiming |
+| Ctrl | crouch, duck |
 | E | talk, use |
 | F | horse, caravan |
+| X | whistle for your horse |
+| T | make camp |
 | B | shop |
 | M | map |
 | H | help |
@@ -138,6 +160,8 @@ All other models and sounds, the music and the films were made for this game.
 
 Nyílt világú 3D western játék macOS-re. Az 1.3 óta angolul indul; magyarra a **Settings → Language / Nyelv** pontban lehet átállítani, a címképernyőről vagy a szünet menüből, játék közben is.
 
+**Újdonságok az 1.5-ben:** új harc (sasszem, fejlövés, guggolás), párbajok és ökölharc, úti események, rablás, kincsestérképek, horgászat, tábor, lófütty, hat ruha, hírnév, kontroller (igazival még nem próbálva); a lovak rendesen járnak a dokkokon, és jól hallható a patadobogásuk; az Esc játék közben is megnyitja a szünet menüt.
+
 **Újdonságok az 1.4.1-ben:** a saját cowboyod is valódi emberekről felvett mozgással áll, jár, fut és ül; természetesebb lépések, jóval kisebb lábcsúszás futás közben; célzás közben hátrálva a lába is hátrafelé lép.
 
 **Újdonságok az 1.4-ben:** élethű arcok és kezek a városlakóknak és banditáknak; valódi emberekről felvett járás, futás, álldogálás, ülés és beszéd; valódi hangfelvételek (lövések, lovak, vonat, ajtók, állatok, tábortűz, órát ütő templomharang).
@@ -150,4 +174,4 @@ Nyílt világú 3D western játék macOS-re. Az 1.3 óta angolul indul; magyarra
 
 **Újdonságok az 1.3-ban:** angol nyelv; kevésbé melegíti a gépet (nagyjából harmadával kevesebb processzormunka, választható képkocka-korlát); kb. kétszer akkora New Land három új északi várossal, hóval, jéggel, fjorddal és 20 méteres sziklaparttal; új, saját Blender-modellek (vonat, .38-as revolver, kút); a letöltött modellek szerzői a játékban és fent is fel vannak tüntetve.
 
-**Indítás:** töltsd le a `WesternMystery-1.4.1-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
+**Indítás:** töltsd le a `WesternMystery-1.5-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
