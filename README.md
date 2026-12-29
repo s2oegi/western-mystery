@@ -7,6 +7,14 @@ An open-world 3D western for macOS, made with Godot 4.7. In English and Hungaria
 ![The main street of Dustwood](jatek.png)
 ![The main street of Omaha with the Capitol](omaha.png)
 
+## New in 1.3.1
+
+- **The people were remodelled in Blender**: faces with wrinkles, lips, eyelids and ears, strand hair and beards, hands with finer fingers, boots, belts, holsters, coats with tails, shawls, aprons, braces, glasses, pipes, ties and new hats.
+- **More different faces**: every trade has four looks, the towns no longer share the same people, and there are 16 different bandits.
+- The last downloaded townsman model is gone; every person except the player is now made for this game.
+
+![The people of the towns](emberek.png)
+
 ## New in 1.3
 
 - **English version.** The game now starts in English; Hungarian is still there. Switch any time: **Settings → Language / Nyelv**, from the title screen or the pause menu.
@@ -40,11 +48,11 @@ A second state on the east coast, with a map of its own.
 
 ## Download and start
 
-1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.3-macOS.zip` (about 425 MB).
+1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.3.1-macOS.zip` (about 420 MB).
 2. Unpack it and start the **Western Mystery** app.
 3. macOS will block the first start, because the game is not notarized by Apple. If you trust the source: **System Settings → Privacy & Security → Open Anyway**.
 
-Built for Apple Silicon and Intel, but only tested on Apple Silicon (M4). About 730 MB unpacked.
+Built for Apple Silicon and Intel, but only tested on Apple Silicon (M4). About 718 MB unpacked.
 
 ## Controls
 
@@ -70,7 +78,6 @@ These downloaded models come from [Sketchfab](https://sketchfab.com) under [Crea
 |---|---|---|
 | [Western Cowboy (Rigged)](https://sketchfab.com/3d-models/western-cowboy-rigged-160bf043b71c458984c81c717b7483c9) | [stevedaman](https://sketchfab.com/stevedaman) | the player |
 | [Horse](https://sketchfab.com/3d-models/horse-a6f860e43e364619bccb174a1ac7d0c9) | [henry_7](https://sketchfab.com/henry_7) | the horses |
-| [Farmer](https://sketchfab.com/3d-models/farmer-49197309a96946b4b194947dcda52ced) | [samsikua](https://sketchfab.com/samsikua) | the farmer |
 | [mauser_karabner_98k](https://sketchfab.com/3d-models/mauser-karabner-98k-4b8d0bdc20354ee9b1a3252ef444f2ff) | [B4_Cobra](https://sketchfab.com/B4_Cobra) | rifle |
 | [Revolver](https://sketchfab.com/3d-models/revolver-c0f8a6995a8344d1b5a55e54cd7143fa) | [Kamesh.Hamare](https://sketchfab.com/Kamesh.Hamare) | the player's revolver |
 | [Low Poly Western Watertower](https://sketchfab.com/3d-models/low-poly-western-watertower-b62fd3f5aa4541b78065fe56565d88f8) | [staticcc](https://sketchfab.com/staticcc) | water towers |
@@ -92,6 +99,8 @@ All other models, the sounds, the music and the films were made for this game.
 
 Nyílt világú 3D western játék macOS-re. Az 1.3 óta angolul indul; magyarra a **Settings → Language / Nyelv** pontban lehet átállítani, a címképernyőről vagy a szünet menüből, játék közben is.
 
+**Újdonságok az 1.3.1-ben:** az emberek Blenderben újramodellezve: részletesebb arcok, haj, szakáll, kezek, ruhák, kalapok; szakmánként négyféle ember, 16 különböző bandita.
+
 **Újdonságok az 1.3-ban:** angol nyelv; kevésbé melegíti a gépet (nagyjából harmadával kevesebb processzormunka, választható képkocka-korlát); kb. kétszer akkora New Land három új északi várossal, hóval, jéggel, fjorddal és 20 méteres sziklaparttal; új, saját Blender-modellek (vonat, .38-as revolver, kút); a letöltött modellek szerzői a játékban és fent is fel vannak tüntetve.
 
-**Indítás:** töltsd le a `WesternMystery-1.3-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
+**Indítás:** töltsd le a `WesternMystery-1.3.1-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
