@@ -1,53 +1,97 @@
 # Western Mystery
 
-Nyílt világú 3D western játék macOS-re, Godot 4.7-tel készítve. A játék nyelve magyar.
+An open-world 3D western for macOS, made with Godot 4.7. In English and Hungarian.
 
-![Dustwood főutcája](jatek.png)
-![Omaha főutcája a kapitóliummal](omaha.png)
+*[Magyarul lentebb.](#magyarul)*
 
-## Újdonságok az 1.2-ben
+![The main street of Dustwood](jatek.png)
+![The main street of Omaha with the Capitol](omaha.png)
 
-**New Land** – egy új állam a kontinens keleti partján, külön térképpel.
+## New in 1.3
 
-![New Land őszi erdeje](newland.png)
+- **English version.** The game now starts in English; Hungarian is still there. Switch any time: **Settings → Language / Nyelv**, from the title screen or the pause menu.
+- **Runs cooler.** About a third less processor work and far fewer draw calls for the same picture, a frame rate limit you can choose (30 / 45 / 60 / none), and the game slows itself down in menus and in the background. The old High quality is now called Ultra.
+- **New Land is about twice as big**: three new towns in the north – Timberline, Icehaven and Goldfield – with snow, ice, a frozen lake and a fjord.
+- **A real coastline**: bays, capes and 20-metre cliffs above the ocean, with icebergs off the north.
+- **New models** made in Blender: a steam train with its cars, a .38 revolver and a well, replacing downloaded ones whose licences did not allow this use.
+- The authors of the remaining downloaded models are named in the game (title screen → Credits) and below.
 
-- **Karaván**: Dustwoodból és Omahából indul. 40 dollár, felszállsz az egyik ott álló lóra, és két hónappal később Pilgrim's Restben vagy, New Land legnyugatibb városában. Vissza ugyanígy.
-- **Hat új város** saját vasúttal: Pilgrim's Rest, Maple Falls, Frost Gap, Harvest, Saltmarsh és a kikötőváros, Liberty Bay.
-- **Új tájak**: vörös-arany juharerdő, havas hegyvidék hóeséssel, préri, láp és óceánpart világítótoronnyal.
-- **Folytatódik a történet**: három új felvonás a tengerparton.
-- **Hat átvezető film**, Blenderben, a játék saját modelljeivel.
-- Javítva: rossz helyen vagy rossz irányban álló székek, padok, lámpaoszlopok és más tárgyak.
+![A conversation in English](english.png)
+![The cliffs of New Land](sziklapart.png)
+![The fjord at Icehaven](fjord.png)
+![The new train in the snow](vonat.png)
+![The map of New Land](terkep.png)
 
-![A karavánállomás Dustwoodban](karavan.png)
-![A karaván naplementében, az átvezető filmből](film.png)
-![New Land térképe](terkep.png)
-![Frost Gap a havas hegyek között](frostgap.png)
-![Liberty Bay kikötője](libertybay.png)
+## New Land
 
-## Letöltés és indítás
+A second state on the east coast, with a map of its own.
 
-1. Nyisd meg a [Releases](../../releases/latest) oldalt, és töltsd le a `WesternMystery-macOS.zip` fájlt (kb. 535 MB).
-2. Csomagold ki, és indítsd el a **Western Mystery** alkalmazást.
-3. Az első indítást a macOS le fogja tiltani, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
+![New Land's autumn forest](newland.png)
 
-A csomag Apple Silicon és Intel processzorra is készült, de csak Apple Silicon gépen (M4) lett kipróbálva. Kicsomagolva kb. 960 MB.
+- **Caravan**: leaves from Dustwood and Omaha. Pay 40 dollars, mount one of the saddled horses there, and two months later you are in Pilgrim's Rest, the westernmost town of New Land. The same way back.
+- **Nine towns** with a railway of their own, maple forest, snowy mountains, prairie, salt marsh and the ocean.
+- **The story goes on**: three more acts on the coast.
+- **Six short films**, made in Blender with the game's own models.
 
-## Irányítás
+![The caravan station in Dustwood](karavan.png)
+![The caravan at sunset, from the film](film.png)
+![Frost Gap among the snowy mountains](frostgap.png)
+![The harbor of Liberty Bay](libertybay.png)
 
-| Billentyű | Mire való |
+## Download and start
+
+1. Open the [Releases](../../releases/latest) page and download `WesternMystery-macOS.zip` (about 425 MB).
+2. Unpack it and start the **Western Mystery** app.
+3. macOS will block the first start, because the game is not notarized by Apple. If you trust the source: **System Settings → Privacy & Security → Open Anyway**.
+
+Built for Apple Silicon and Intel, but only tested on Apple Silicon (M4). About 730 MB unpacked.
+
+## Controls
+
+| Key | What it does |
 |---|---|
-| WASD | mozgás |
-| Shift | futás |
-| Space | ugrás |
-| Bal / jobb egérgomb | lövés / célzás |
-| Q | célzás (rövid nyomás: fent marad, nyomva tartva: amíg fogod) |
-| E | beszélgetés, használat |
-| F | ló, karaván |
-| B | bolt |
-| M | térkép |
-| H | súgó |
-| Esc | szünet |
+| WASD | move |
+| Shift | run |
+| Space | jump |
+| Left / right mouse button | shoot / aim |
+| Q | aim (tap: stays on, hold: as long as you hold it) |
+| E | talk, use |
+| F | horse, caravan |
+| B | shop |
+| M | map |
+| H | help |
+| Esc | pause, settings |
 
-## Modellek
+## Credits
 
-A modellek egy része ehhez a játékhoz készült Blenderben, más részük letöltött modell. A letöltött modellek licence még nincs mind ellenőrizve, ezért a játék egyelőre nem terjeszthető tovább.
+These downloaded models come from [Sketchfab](https://sketchfab.com) under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). They were adapted for the game (size, materials, splitting, simplifying).
+
+| Model | Author | In the game |
+|---|---|---|
+| [Western Cowboy (Rigged)](https://sketchfab.com/3d-models/western-cowboy-rigged-160bf043b71c458984c81c717b7483c9) | [stevedaman](https://sketchfab.com/stevedaman) | the player |
+| [Horse](https://sketchfab.com/3d-models/horse-a6f860e43e364619bccb174a1ac7d0c9) | [henry_7](https://sketchfab.com/henry_7) | the horses |
+| [Farmer](https://sketchfab.com/3d-models/farmer-49197309a96946b4b194947dcda52ced) | [samsikua](https://sketchfab.com/samsikua) | the farmer |
+| [mauser_karabner_98k](https://sketchfab.com/3d-models/mauser-karabner-98k-4b8d0bdc20354ee9b1a3252ef444f2ff) | [B4_Cobra](https://sketchfab.com/B4_Cobra) | rifle |
+| [Revolver](https://sketchfab.com/3d-models/revolver-c0f8a6995a8344d1b5a55e54cd7143fa) | [Kamesh.Hamare](https://sketchfab.com/Kamesh.Hamare) | the player's revolver |
+| [Low Poly Western Watertower](https://sketchfab.com/3d-models/low-poly-western-watertower-b62fd3f5aa4541b78065fe56565d88f8) | [staticcc](https://sketchfab.com/staticcc) | water towers |
+| [Old western bar](https://sketchfab.com/3d-models/old-western-bar-92bbdbca832a49d793df3d0448938091) | [gallacs](https://sketchfab.com/gallacs) | saloon counters |
+| [Western House - Mobile Game ready](https://sketchfab.com/3d-models/western-house-mobile-game-ready-e1ab8874294240c9830e718fa51e867c) | [alihaghshenas821](https://sketchfab.com/alihaghshenas821) | houses |
+| [Western church - Mobile GameReady](https://sketchfab.com/3d-models/western-church-mobile-gameready-64f89f8e3e0348d493925a257a9baf0d) | [alihaghshenas821](https://sketchfab.com/alihaghshenas821) | church exteriors |
+| [Western Town House 1](https://sketchfab.com/3d-models/western-town-house-1-046e0e8b768b4d95a22dc482c100903a) | [FearlessAstroStar](https://sketchfab.com/FearlessAstroStar) | houses |
+| [Southern Gothic (western) prop kit](https://sketchfab.com/3d-models/southern-gothic-western-prop-kit-da9a2112e0ce449b99782e998a241bd6) | [PickledCactusAlan](https://sketchfab.com/PickledCactusAlan) | barrels, crates, wagons, grave crosses |
+| [Red sand desert Canyon](https://sketchfab.com/3d-models/red-sand-desert-canyon-ff0e9c5ae84047e88ad6b6d1bbd51a7e) | [tbr27](https://sketchfab.com/tbr27) | desert rocks |
+| [Sand Dunes](https://sketchfab.com/3d-models/sand-dunes-6bd9a0d96ef4463a8efd45af2be595ac) | [Helindu](https://sketchfab.com/Helindu) | sand texture |
+| [Simple grass chunks](https://sketchfab.com/3d-models/simple-grass-chunks-eb4f6dc9d4e3455ea3435385faf58b60) | [3dhdscan](https://sketchfab.com/3dhdscan) | ground textures, grass tufts |
+| [Realtime Grass](https://sketchfab.com/3d-models/realtime-grass-07d38555cae844f7abdeace9d19c4777) | [mfhscoobydoo](https://sketchfab.com/mfhscoobydoo) | grass |
+
+The downloaded files came without a licence file; the authors were identified from the titles and triangle counts on the Sketchfab pages. “Western Town House 1” and a few others match by title only, and whether each uploader made the model themselves cannot be verified.
+
+All other models, the sounds, the music and the films were made for this game.
+
+## Magyarul
+
+Nyílt világú 3D western játék macOS-re. Az 1.3 óta angolul indul; magyarra a **Settings → Language / Nyelv** pontban lehet átállítani, a címképernyőről vagy a szünet menüből, játék közben is.
+
+**Újdonságok az 1.3-ban:** angol nyelv; kevésbé melegíti a gépet (nagyjából harmadával kevesebb processzormunka, választható képkocka-korlát); kb. kétszer akkora New Land három új északi várossal, hóval, jéggel, fjorddal és 20 méteres sziklaparttal; új, saját Blender-modellek (vonat, .38-as revolver, kút); a letöltött modellek szerzői a játékban és fent is fel vannak tüntetve.
+
+**Indítás:** töltsd le a `WesternMystery-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
