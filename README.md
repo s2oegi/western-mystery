@@ -7,6 +7,12 @@ An open-world 3D western for macOS, made with Godot 4.7. In English and Hungaria
 ![The main street of Dustwood](jatek.png)
 ![The main street of Omaha with the Capitol](omaha.png)
 
+## New in 1.5.2
+
+- Your cowboy **steps up kerbs, porch steps and boardwalk edges** instead of standing stuck against them.
+- The **camera no longer slides into the ground** or walls when you look up from low.
+- You can no longer **get stuck between the saloon chairs**.
+
 ## New in 1.5.1
 
 How the stranger got to Dustwood.
@@ -109,11 +115,11 @@ A second state on the east coast, with a map of its own.
 
 ## Download and start
 
-1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.5.1-macOS.zip` (about 471 MB).
+1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.5.2-macOS.zip` (about 471 MB).
 2. Unpack it and start the **Western Mystery** app.
 3. macOS will block the first start, because the game is not notarized by Apple. If you trust the source: **System Settings → Privacy & Security → Open Anyway**.
 
-Built for Apple Silicon and Intel, but only tested on Apple Silicon (M4). About 795 MB unpacked.
+Built for Apple Silicon and Intel, but only tested on Apple Silicon (M4). About 786 MB unpacked.
 
 ## Controls
 
@@ -170,6 +176,8 @@ All other models and sounds, the music and the films were made for this game.
 
 Nyílt világú 3D western játék macOS-re. Az 1.3 óta angolul indul; magyarra a **Settings → Language / Nyelv** pontban lehet átállítani, a címképernyőről vagy a szünet menüből, játék közben is.
 
+**Újdonságok az 1.5.2-ben:** fellépés a kisebb padkákra és lépcsőfokokra; a kamera nem csúszik bele a földbe; a kocsmákban nem lehet beragadni a székek közé.
+
 **Újdonságok az 1.5.1-ben:** új kezdés: egy film mutatja meg, hogyan kerültél Dustwoodba (Crowe távirata, az éjszakai vonat, hajnal a Redrocki úti táborban), utána egy előjáték tanítja meg az irányítást – távirat (E), felülés (F, fütty X), lovaglás a Lusta S-re (Shift, M), három üveg Jeb Sloane kerítésén (Q/jobb egér, bal egér, R) –, és Dustwoodban indul a történet. A mentések továbbra is használhatók, előjáték nélkül.
 
 **Újdonságok az 1.5-ben:** új harc (sasszem, fejlövés, guggolás), párbajok és ökölharc, úti események, rablás, kincsestérképek, horgászat, tábor, lófütty, hat ruha, hírnév, kontroller (igazival még nem próbálva); a lovak rendesen járnak a dokkokon, és jól hallható a patadobogásuk; az Esc játék közben is megnyitja a szünet menüt.
@@ -186,4 +194,4 @@ Nyílt világú 3D western játék macOS-re. Az 1.3 óta angolul indul; magyarra
 
 **Újdonságok az 1.3-ban:** angol nyelv; kevésbé melegíti a gépet (nagyjából harmadával kevesebb processzormunka, választható képkocka-korlát); kb. kétszer akkora New Land három új északi várossal, hóval, jéggel, fjorddal és 20 méteres sziklaparttal; új, saját Blender-modellek (vonat, .38-as revolver, kút); a letöltött modellek szerzői a játékban és fent is fel vannak tüntetve.
 
-**Indítás:** töltsd le a `WesternMystery-1.5.1-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
+**Indítás:** töltsd le a `WesternMystery-1.5.2-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
