@@ -1,6 +1,6 @@
 # Western Mystery
 
-An open-world 3D western for macOS, made with Godot 4.7. In English and Hungarian.
+An open-world 3D western for macOS and Windows, made with Godot 4.7. In English and Hungarian.
 
 *[Magyarul lentebb.](#magyarul)*
 
@@ -115,11 +115,21 @@ A second state on the east coast, with a map of its own.
 
 ## Download and start
 
+### macOS
+
 1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.5.2-macOS.zip` (about 471 MB).
 2. Unpack it and start the **Western Mystery** app.
 3. macOS will block the first start, because the game is not notarized by Apple. If you trust the source: **System Settings → Privacy & Security → Open Anyway**.
 
 Built for Apple Silicon and Intel, but only tested on Apple Silicon (M4). About 786 MB unpacked.
+
+### Windows
+
+1. Open the [Releases](../../releases/latest) page and download `WesternMystery-1.5.2-Windows.zip` (about 452 MB).
+2. Unpack the whole folder (right click → **Extract All**) and start `WesternMystery.exe`. Keep `WesternMystery.pck` next to it, the game does not start without it.
+3. Windows may warn about an unknown publisher, because the game is not signed. If you trust the source: **More info → Run anyway**.
+
+For 64-bit Windows 10 or 11 on an Intel or AMD processor, with a graphics card that supports Vulkan or Direct3D 12. About 761 MB unpacked. **The Windows version has not been tested on a real Windows computer yet** – please open an [issue](../../issues) if something does not work.
 
 ## Controls
 
@@ -174,7 +184,7 @@ All other models and sounds, the music and the films were made for this game.
 
 ## Magyarul
 
-Nyílt világú 3D western játék macOS-re. Az 1.3 óta angolul indul; magyarra a **Settings → Language / Nyelv** pontban lehet átállítani, a címképernyőről vagy a szünet menüből, játék közben is.
+Nyílt világú 3D western játék macOS-re és Windowsra. Az 1.3 óta angolul indul; magyarra a **Settings → Language / Nyelv** pontban lehet átállítani, a címképernyőről vagy a szünet menüből, játék közben is.
 
 **Újdonságok az 1.5.2-ben:** fellépés a kisebb padkákra és lépcsőfokokra; a kamera nem csúszik bele a földbe; a kocsmákban nem lehet beragadni a székek közé.
 
@@ -194,4 +204,6 @@ Nyílt világú 3D western játék macOS-re. Az 1.3 óta angolul indul; magyarra
 
 **Újdonságok az 1.3-ban:** angol nyelv; kevésbé melegíti a gépet (nagyjából harmadával kevesebb processzormunka, választható képkocka-korlát); kb. kétszer akkora New Land három új északi várossal, hóval, jéggel, fjorddal és 20 méteres sziklaparttal; új, saját Blender-modellek (vonat, .38-as revolver, kút); a letöltött modellek szerzői a játékban és fent is fel vannak tüntetve.
 
-**Indítás:** töltsd le a `WesternMystery-1.5.2-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
+**Indítás macOS-en:** töltsd le a `WesternMystery-1.5.2-macOS.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki, és indítsd el. Az első indítást a macOS letiltja, mert a játék nincs az Apple által hitelesítve. Ha megbízol a forrásban: **Rendszerbeállítások → Adatvédelem és biztonság → Megnyitás mindenképp**.
+
+**Indítás Windowson:** töltsd le a `WesternMystery-1.5.2-Windows.zip` fájlt a [Releases](../../releases/latest) oldalról, csomagold ki az egész mappát (jobb klikk → **Az összes kibontása**), és indítsd el a `WesternMystery.exe` fájlt. A `WesternMystery.pck` maradjon mellette, nélküle nem indul el. A Windows figyelmeztethet, hogy ismeretlen a kiadó, mert a játék nincs aláírva. Ha megbízol a forrásban: **További információ → Futtatás mindenképpen**. 64 bites Windows 10 vagy 11 kell hozzá, Intel vagy AMD processzorral. **Igazi Windowsos gépen még nem próbáltuk ki**; ha valami nem működik, írd meg az [Issues](../../issues) oldalon.
